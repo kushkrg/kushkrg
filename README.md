@@ -78,8 +78,8 @@ I'm a **Full Stack Web Developer & Game Developer from Delhi, India** with 6+ ye
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kushkrg&show_icons=true&theme=radical" alt="Lavkush's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushkrg&layout=compact&theme=radical" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=kushkrg&show_icons=true&theme=radical" alt="Lavkush's GitHub stats" height="165" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=kushkrg&layout=compact&theme=radical" alt="Top languages" height="165" />
 </p>
 
 ---
